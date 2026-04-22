@@ -95,7 +95,7 @@ programa
 				// ... adicionar as outras descrições conforme a tabela ...
 				
 				energia -= dano
-				escreva("Você perdeu ", dano, " de energia.\n\n")
+				escreva("Você perdeu ", dano, " de energia.\n\n2")
 			}
 
 			// Validação de Energia Máxima
@@ -133,7 +133,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 3081; 
+ * @POSICAO-CURSOR = 11; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;

@@ -45,7 +45,7 @@ programa
 			se(temBarricadaAtiva) escreva(" | [BARRICADA MONTADA]")
 			escreva("\n-------------------------------------------")
 			
-			escreva("\n1 - Explorar (-15)\n2 - Descansar\n3 - Procurar Suprimentos/Itens\n4 - Usar Item da Mochila\nEscolha: ")
+			escreva("\n1 - Explorar\n2 - Descansar\n3 - Procurar Suprimentos/Itens\n4 - Usar Item da Mochila\nEscolha: ")
 			leia(acao)
 
 			escolha (acao) {
@@ -149,7 +149,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 3078; 
+ * @POSICAO-CURSOR = 4019; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
